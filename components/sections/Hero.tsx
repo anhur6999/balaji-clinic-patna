@@ -3,23 +3,33 @@ import path from 'path';
 import HeroClient from './HeroClient';
 
 export default function Hero() {
-  let hasClinicReception = false;
-  let hasDoctorProfile = false;
+  let heroBgUrl = "https://picsum.photos/seed/dentalhero/800/1000";
+  let doctorImgUrl = "https://picsum.photos/seed/doctorhero/600/800";
   
   try {
     const imageDir = path.join(process.cwd(), 'public', 'images');
     if (fs.existsSync(imageDir)) {
-      const files = fs.readdirSync(imageDir).map(f => f.toLowerCase());
-      hasClinicReception = files.some(f => f.includes('clinic-reception') || f.includes('clinic'));
-      hasDoctorProfile = files.some(f => f.includes('doctor-profile') || f.includes('doctor') || f.includes('drparijat'));
+      const files = fs.readdirSync(imageDir);
+      
+      const receptionFile = files.find(f => {
+        const lf = f.toLowerCase();
+        return lf.includes('clinic-reception') || lf.includes('clinic');
+      });
+      if (receptionFile) {
+        heroBgUrl = `/images/${receptionFile}`;
+      }
+      
+      const doctorFile = files.find(f => {
+        const lf = f.toLowerCase();
+        return lf.includes('doctor-profile') || lf.includes('doctor') || lf.includes('drparijat');
+      });
+      if (doctorFile) {
+        doctorImgUrl = `/images/${doctorFile}`;
+      }
     }
   } catch (e) {
     console.error("Could not read images directory", e);
   }
-
-  // Fallback to picsum placeholders if user hasn't uploaded specific images yet
-  const heroBgUrl = hasClinicReception ? "/images/clinic-reception.jpg" : "https://picsum.photos/seed/dentalhero/800/1000";
-  const doctorImgUrl = hasDoctorProfile ? "/images/doctor-profile.jpg" : "https://picsum.photos/seed/doctorhero/600/800";
 
   return <HeroClient heroBgUrl={heroBgUrl} doctorImgUrl={doctorImgUrl} />;
 }

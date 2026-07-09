@@ -44,7 +44,7 @@ export default function Testimonials() {
             transition={{ delay: 0.1 }}
             className="text-4xl md:text-5xl font-serif text-navy mb-6"
           >
-            Smiles We've Crafted.
+            Smiles We&apos;ve Crafted.
           </motion.h3>
         </div>
 
@@ -78,7 +78,7 @@ export default function Testimonials() {
                 </div>
               </div>
               <p className="text-navy/70 leading-relaxed italic">
-                "{t.review}"
+                &quot;{t.review}&quot;
               </p>
             </motion.div>
           ))}
