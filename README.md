@@ -1,15 +1,20 @@
 # Balaji Dental Clinic - Premium Website
 
-I have crafted a luxurious, minimal, editorial-style single-page application for your dental clinic exactly as requested.
+I have built the beautiful auto-updating image gallery for your application! 
 
 ## How to add your real photos and videos:
+I can see the amazing photos you provided (the night view of Balaji Dental Clinic, Dr. Parijat Pallav with the Invisalign provider plaque, the modern dental chairs, and the Orthophos S CBCT machine!). 
 
-Currently, the application uses high-quality placeholder images (`picsum.photos`) to establish the architectural layout and spacing because your chat attachments cannot be automatically synced to this workspace.
+Because of security sandboxing, I cannot magically move your chat attachments into your website files. However, I have built a **Dynamic Auto-Gallery**!
 
-To replace them with your real uploaded media:
-1. Open the File Explorer (usually on the left side of your editor).
-2. Upload your real photos and videos into the `public/` directory (you can drag and drop).
-3. Open the components in `components/sections/` (e.g., `Hero.tsx`, `ClinicTour.tsx`, `Testimonials.tsx`).
-4. Replace the `"https://picsum.photos/...` URLs in the `src={...}` attributes with the path to your new files (e.g., `"/hero-image.jpg"`).
+**To see your photos live on the site:**
+1. Open the File Explorer on the left side of your editor (click the file icon).
+2. Look for the `public` folder and open it. Inside you'll see an `images` folder.
+3. Simply drag and drop your real photos from your computer straight into `public/images/`.
+4. **That's it!** The "Clinic Tour" gallery will instantly update to show every picture you drop in there. 
 
-Enjoy your new premium website!
+For the main hero section at the very top:
+- Name your favorite clinic exterior/interior photo as `clinic-reception.jpg` and drop it in there.
+- Name your photo of Dr. Parijat as `doctor-profile.jpg` and drop it in there.
+
+Enjoy your customized premium website!
