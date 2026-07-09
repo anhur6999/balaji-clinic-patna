@@ -1,0 +1,75 @@
+'use client';
+import { useState } from 'react';
+import { motion, AnimatePresence } from 'motion/react';
+import { ArrowRight, Sparkles, Shield, Clock, Star, ChevronRight, Play, Award, CheckCircle2, Instagram, Globe, GraduationCap, Quote, Activity, HeartPulse, Zap, ArrowLeftRight, MapPin, PlayCircle, Camera, Video, Phone, MessageCircle, Mail, AlertCircle, Navigation, Car, CalendarHeart, Facebook, Twitter } from 'lucide-react';
+import Image from 'next/image';
+
+const fadeUp = {
+  initial: { opacity: 0, y: 20 },
+  animate: { opacity: 1, y: 0 },
+  transition: { duration: 0.8, ease: [0.16, 1, 0.3, 1] }
+};
+
+export default function Home() {
+  return (
+    <main className="min-h-screen bg-[#0B1021]">
+      <nav className="fixed w-full z-50 bg-[#0B1021]/80 backdrop-blur-md border-b border-white/5 py-4">
+        <div className="max-w-7xl mx-auto px-6 flex justify-between items-center">
+          <div className="text-xl font-serif text-white tracking-wider">BALAJI DENTAL</div>
+          <a href="https://remedoapp.com/rweb/doctors/drparijatpallav?param=booking&utm_source=gmb&utm_medium=appt_link&utm_campaign=tu&rwg_token=AE37R_j2ICn45l3pxEVA8gUOJ8AVsZRVme5K3vEXqcFEkfa93ggrkHsTjllOLZt5laj7Zl9yXCY0QlmTiPINzdGu3t5UuxFnOg%3D%3D" target="_blank" rel="noreferrer" className="px-6 py-2 rounded-full bg-amber-400 text-black font-medium hover:bg-amber-300 transition-colors">
+            Book Consultation
+          </a>
+        </div>
+      </nav>
+
+      <section className="relative min-h-screen pt-32 pb-20 flex items-center justify-center overflow-hidden">
+        <div className="absolute inset-0 z-0">
+          <div className="absolute inset-0 bg-gradient-to-b from-[#0B1021]/80 via-[#0B1021]/95 to-[#0B1021] z-10" />
+          <Image src="https://picsum.photos/seed/clinicbg/1920/1080" alt="Clinic" fill className="object-cover opacity-30" referrerPolicy="no-referrer" />
+        </div>
+        
+        <div className="relative z-20 max-w-5xl mx-auto px-6 text-center">
+          <motion.h1 variants={fadeUp} initial="initial" animate="animate" className="text-5xl md:text-7xl font-serif text-white mb-6">
+            Architectural Perfection in Dentistry
+          </motion.h1>
+          <motion.p variants={fadeUp} initial="initial" animate="animate" transition={{ delay: 0.2 }} className="text-lg md:text-xl text-slate-300 mb-10 max-w-2xl mx-auto">
+            Experience unparalleled luxury, privacy, and precision in our state-of-the-art clinic.
+          </motion.p>
+          <motion.div variants={fadeUp} initial="initial" animate="animate" transition={{ delay: 0.4 }} className="flex flex-col sm:flex-row justify-center gap-4">
+             <a href="https://remedoapp.com/rweb/doctors/drparijatpallav?param=booking&utm_source=gmb&utm_medium=appt_link&utm_campaign=tu&rwg_token=AE37R_j2ICn45l3pxEVA8gUOJ8AVsZRVme5K3vEXqcFEkfa93ggrkHsTjllOLZt5laj7Zl9yXCY0QlmTiPINzdGu3t5UuxFnOg%3D%3D" target="_blank" rel="noreferrer" className="px-10 py-4 rounded-full bg-amber-400 text-[#0B1021] font-semibold flex items-center justify-center gap-3 hover:bg-amber-300 transition-colors">
+                Book Consultation <ArrowRight className="w-5 h-5" />
+              </a>
+          </motion.div>
+        </div>
+      </section>
+
+      <section className="py-24 bg-white text-black">
+        <div className="max-w-7xl mx-auto px-6">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl font-serif mb-4">Our Services</h2>
+            <p className="text-slate-600 max-w-2xl mx-auto">World-class treatments tailored for your perfect smile.</p>
+          </div>
+          
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {['Veneers', 'Implants', 'Invisalign', 'Whitening', 'Root Canal', 'Emergency'].map((service, i) => (
+              <div key={i} className="p-8 rounded-3xl bg-slate-50 border border-slate-100 hover:shadow-lg transition-all duration-300">
+                <div className="w-12 h-12 bg-amber-100 rounded-full flex items-center justify-center mb-6">
+                  <Star className="w-6 h-6 text-amber-600" />
+                </div>
+                <h3 className="text-xl font-semibold mb-3">{service}</h3>
+                <p className="text-slate-500 mb-6">Premium care and precision for lasting results.</p>
+                <a href="https://remedoapp.com/rweb/doctors/drparijatpallav?param=booking&utm_source=gmb&utm_medium=appt_link&utm_campaign=tu&rwg_token=AE37R_j2ICn45l3pxEVA8gUOJ8AVsZRVme5K3vEXqcFEkfa93ggrkHsTjllOLZt5laj7Zl9yXCY0QlmTiPINzdGu3t5UuxFnOg%3D%3D" target="_blank" rel="noreferrer" className="text-amber-600 font-medium flex items-center gap-2 hover:gap-3 transition-all">
+                  Book Now <ArrowRight className="w-4 h-4" />
+                </a>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+      
+      <footer className="py-12 border-t border-white/10 text-center text-slate-400">
+        <p>© 2026 Balaji Dental Clinic. All rights reserved.</p>
+      </footer>
+    </main>
+  );
+}

@@ -1,6 +1,5 @@
-import type {Metadata} from 'next';
-import { Inter, Playfair_Display } from 'next/font/google';
 import './globals.css';
+import { Inter, Playfair_Display } from 'next/font/google';
 
 const inter = Inter({
   subsets: ['latin'],
@@ -12,15 +11,19 @@ const playfair = Playfair_Display({
   variable: '--font-serif',
 });
 
-export const metadata: Metadata = {
-  title: 'Balaji Dental Clinic | Premium Dental Aesthetics',
-  description: 'Architectural perfection in dentistry. Experience unparalleled luxury, privacy, and precision in our state-of-the-art clinic.',
+export const metadata = {
+  title: 'Balaji Dental and Orthodontic Clinic',
+  description: 'Premium Dental Care by Dr. Parijat Pallav M.D.S.',
 };
 
-export default function RootLayout({children}: {children: React.ReactNode}) {
+export default function RootLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
   return (
-    <html lang="en" className={`${inter.variable} ${playfair.variable} scroll-smooth`}>
-      <body className="font-sans antialiased bg-[#0B1021] text-white selection:bg-amber-500/30 selection:text-amber-200" suppressHydrationWarning>
+    <html lang="en" className={`${inter.variable} ${playfair.variable}`}>
+      <body className="bg-warm-white text-navy font-sans antialiased selection:bg-gold/30 selection:text-navy">
         {children}
       </body>
     </html>

@@ -1,1 +1,20 @@
 @import "tailwindcss";
+@import "tw-animate-css";
+
+@theme {
+  --color-navy: #0A192F;
+  --color-navy-light: #112240;
+  --color-gold: #D4AF37;
+  --color-gold-light: #F3E5AB;
+  --color-warm-white: #FCFBF9;
+  --color-light-grey: #F5F5F7;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-warm-white);
+  color: var(--color-navy);
+}

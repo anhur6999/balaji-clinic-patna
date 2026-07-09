@@ -1,20 +1,15 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Balaji Dental Clinic - Premium Website
 
-# Run and deploy your AI Studio app
+I have crafted a luxurious, minimal, editorial-style single-page application for your dental clinic exactly as requested.
 
-This contains everything you need to run your app locally.
+## How to add your real photos and videos:
 
-View your app in AI Studio: https://ai.studio/apps/6ca15c34-72f5-4373-9fe1-aee3ca8782ac
+Currently, the application uses high-quality placeholder images (`picsum.photos`) to establish the architectural layout and spacing because your chat attachments cannot be automatically synced to this workspace.
 
-## Run Locally
+To replace them with your real uploaded media:
+1. Open the File Explorer (usually on the left side of your editor).
+2. Upload your real photos and videos into the `public/` directory (you can drag and drop).
+3. Open the components in `components/sections/` (e.g., `Hero.tsx`, `ClinicTour.tsx`, `Testimonials.tsx`).
+4. Replace the `"https://picsum.photos/...` URLs in the `src={...}` attributes with the path to your new files (e.g., `"/hero-image.jpg"`).
 
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Enjoy your new premium website!
